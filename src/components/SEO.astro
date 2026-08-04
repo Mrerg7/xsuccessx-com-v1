@@ -94,6 +94,10 @@ const structuredData = {
         seller: { '@id': `${SITE.url}/#organization` },
         shippingDetails: {
           '@type': 'OfferShippingDetails',
+          shippingDestination: {
+            '@type': 'DefinedRegion',
+            addressCountry: 'US',
+          },
           shippingRate: {
             '@type': 'MonetaryAmount',
             value: '0',
@@ -117,6 +121,10 @@ const structuredData = {
         },
         hasMerchantReturnPolicy: {
           '@type': 'MerchantReturnPolicy',
+          applicableCountry: {
+            '@type': 'Country',
+            name: 'US',
+          },
           returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
           merchantReturnDays: 0,
           returnMethod: 'https://schema.org/ReturnByMail',
