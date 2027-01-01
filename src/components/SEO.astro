@@ -47,90 +47,18 @@ const structuredData = {
       name: title,
       description,
       isPartOf: { '@id': `${SITE.url}/#website` },
-      about: { '@id': `${SITE.url}/#product` },
+      about: { '@id': `${SITE.url}/#thing` },
       datePublished: SITE.datePublished,
       dateModified: SITE.datePublished,
       inLanguage: 'en-US',
     },
     {
-      '@type': 'Product',
-      '@id': `${SITE.url}/#product`,
+      '@type': 'Thing',
+      '@id': `${SITE.url}/#thing`,
       name: 'xsuccessx.com domain name',
       description:
         'Premium .com domain available for acquisition. Ideal for X.com creator resources, social media education, and creator economy brands.',
       image,
-      category: 'Domain Name',
-      brand: {
-        '@type': 'Brand',
-        name: SITE.name,
-      },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '5',
-        bestRating: '5',
-        ratingCount: '1',
-        reviewCount: '1',
-      },
-      review: [
-        {
-          '@type': 'Review',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-            bestRating: '5',
-          },
-          author: {
-            '@type': 'Organization',
-            name: SITE.author,
-          },
-        },
-      ],
-      offers: {
-        '@type': 'Offer',
-        availability: 'https://schema.org/InStock',
-        price: '0',
-        priceCurrency: 'USD',
-        url: SITE.url,
-        seller: { '@id': `${SITE.url}/#organization` },
-        shippingDetails: {
-          '@type': 'OfferShippingDetails',
-          shippingDestination: {
-            '@type': 'DefinedRegion',
-            addressCountry: 'US',
-          },
-          shippingRate: {
-            '@type': 'MonetaryAmount',
-            value: '0',
-            currency: 'USD',
-          },
-          deliveryTime: {
-            '@type': 'ShippingDeliveryTime',
-            handlingTime: {
-              '@type': 'QuantitativeValue',
-              minValue: 0,
-              maxValue: 1,
-              unitCode: 'd',
-            },
-            transitTime: {
-              '@type': 'QuantitativeValue',
-              minValue: 0,
-              maxValue: 0,
-              unitCode: 'd',
-            },
-          },
-        },
-        hasMerchantReturnPolicy: {
-          '@type': 'MerchantReturnPolicy',
-          applicableCountry: {
-            '@type': 'Country',
-            name: 'US',
-          },
-          returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
-          merchantReturnDays: 0,
-          returnMethod: 'https://schema.org/ReturnByMail',
-          returnFees: 'https://schema.org/FreeReturn',
-        },
-      },
     },
     {
       '@type': 'FAQPage',
